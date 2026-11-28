@@ -1,0 +1,13 @@
+# Rules are tried top to bottom; the first match wins.
+# Placeholders: {year} {month} from the file's modified time, {ext} its extension.
+[[rule]]
+match = "*.pdf"
+to = "Documents/{year}"
+
+[[rule]]
+match = "*.jpg"
+to = "Pictures/{year}-{month}"
+
+[[rule]]
+match = "*.zip"
+to = "Archives"
